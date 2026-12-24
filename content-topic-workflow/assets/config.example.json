@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "name": "",
+    "niche": "",
+    "audience": "",
+    "goal": "",
+    "positioning": "",
+    "experience_and_assets": [],
+    "avoid_topics": []
+  },
+  "platforms": [],
+  "benchmark_accounts": [],
+  "data_source": {
+    "mode": "import",
+    "files": [],
+    "connector": null
+  },
+  "analysis": {
+    "timezone": "Asia/Shanghai",
+    "start_date": null,
+    "end_date": null,
+    "priority_metrics": ["likes"],
+    "topic_count": 5
+  },
+  "collection": {
+    "allow_paid_requests": false,
+    "max_total_usd": 0,
+    "max_requests": 0,
+    "max_pages_per_account": 1
+  },
+  "output_dir": "outputs/topic-workflow"
+}
