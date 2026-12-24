@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体选题情报工作流"
+  short_description: "按你的定位和数据分析对标内容，比较历史表现，生成有来源和个人角度的选题"
+  default_prompt: "用 $content-topic-workflow 帮我做选题情报分析；如我还没提供数据，请让我选择接入XTikAPI等采集工具，或直接提供表格，再结合我的定位推荐有依据的选题。"
